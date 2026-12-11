@@ -72,9 +72,14 @@ def categoria(cargo: str, tipo_orgao: str) -> str | None:
     return "magistrado"
 
 
+def limpar_texto(texto: str | None) -> str:
+    """Remove quebras de linha, tabulações e espaços repetidos que algumas fontes publicam."""
+    return " ".join((texto or "").split())
+
+
 def limpar_cargo(cargo: str) -> str:
     """Cargos sem conteúdo útil na fonte (zero, traço, número, "desconhecido") viram vazio."""
-    cargo = (cargo or "").strip()
+    cargo = limpar_texto(cargo)
     return "" if _CARGO_SEM_CONTEUDO.match(_sem_acento(cargo)) else cargo
 
 
@@ -132,9 +137,9 @@ def _observar(caminhos: Caminhos, orgao: str, tipo: str, meses: list[str]) -> tu
                 obs.update(
                     referencia=mes,
                     categoria=cat,
-                    nome_fonte=nome.upper(),
+                    nome_fonte=limpar_texto(nome).upper(),
                     cargo=limpar_cargo(cargo),
-                    lotacao=(linha.get("local_trabalho") or "").strip(),
+                    lotacao=limpar_texto(linha.get("local_trabalho")),
                     matricula=limpar_matricula(linha.get("matricula")) or obs.get("matricula", ""),
                 )
         repetidos.update(k for k, n in no_mes.items() if n > 1)

@@ -30,10 +30,10 @@ Estão incluídos os tribunais superiores, federais, do trabalho, eleitorais, mi
 A API é formada por arquivos JSON estáticos, sem cadastro nem chave de acesso.
 
 ```
-https://cdn.jsdelivr.net/gh/whoisdon/togas@main/api/v1/
+https://whoisdon.github.io/togas/api/v1/
 ```
 
-O mesmo conteúdo é servido pelo GitHub Pages em `https://whoisdon.github.io/togas/api/v1/`.
+O mesmo conteúdo está disponível pelo jsDelivr em `https://cdn.jsdelivr.net/gh/whoisdon/togas@main/api/v1/`, arquivo por arquivo.
 
 | Recurso | Conteúdo |
 |---|---|
@@ -51,7 +51,7 @@ Para identificar uma pessoa a partir do órgão e do nome:
 ```python
 import json, urllib.request
 
-BASE = "https://cdn.jsdelivr.net/gh/whoisdon/togas@main/api/v1/"
+BASE = "https://whoisdon.github.io/togas/api/v1/"
 
 indice = json.load(urllib.request.urlopen(BASE + "indices/tjam.json"))
 identificador = indice["nomes"].get("NOME COMPLETO DA PESSOA")

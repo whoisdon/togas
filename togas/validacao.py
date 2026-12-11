@@ -52,6 +52,10 @@ def validar(caminhos: Caminhos, base: Path | None = None) -> list[str]:
             erros.append(f"pessoas.csv linha {n}: id repetido {r['id']}")
         por_id[r["id"]] = r
         esperado = normalizar_nome(r["nome_fonte"])
+        for campo in ("nome_fonte", "cargo", "lotacao", "matricula"):
+            valor = r.get(campo) or ""
+            if valor != " ".join(valor.split()):
+                erros.append(f"pessoas.csv linha {n}: {campo} de {r['id']} tem quebra de linha ou espaço sobrando")
         if r["nome_normalizado"] != esperado:
             erros.append(f"pessoas.csv linha {n}: nome_normalizado de {r['id']} deveria ser {esperado!r}")
         chave = (r["orgao"], r["nome_normalizado"])

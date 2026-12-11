@@ -5,12 +5,17 @@ A API é composta por arquivos JSON estáticos na pasta `api/v1`, gerados a part
 ## Endereço base
 
 ```
-https://cdn.jsdelivr.net/gh/whoisdon/togas@main/api/v1/
+https://whoisdon.github.io/togas/api/v1/
 ```
 
-O mesmo conteúdo está disponível em `https://raw.githubusercontent.com/whoisdon/togas/main/api/v1/`. Para fixar uma versão, substitua `@main` por uma tag publicada, como `@v0.1.0`.
+A publicação no GitHub Pages é atualizada logo após cada mudança na branch `main`.
 
-O jsDelivr mantém os arquivos em cache por até 12 horas. Sistemas que precisam da versão mais recente logo após uma atualização devem usar uma tag ou o endereço do GitHub.
+Endereços alternativos, que servem os mesmos arquivos:
+
+| Serviço | Endereço | Observação |
+|---|---|---|
+| jsDelivr | `https://cdn.jsdelivr.net/gh/whoisdon/togas@main/api/v1/` | CDN com cache de até 12 horas. Aceita versões fixas, como `@v0.1.0`. Não lista o conteúdo das pastas |
+| GitHub | `https://raw.githubusercontent.com/whoisdon/togas/main/api/v1/` | Sem cache, com limite de requisições |
 
 ## Recursos
 
@@ -41,7 +46,7 @@ O número CNJ tem o formato `NNNNNNN-DD.AAAA.J.TR.OOOO`. Os campos `J` e `TR` fo
 ```python
 import json, re, urllib.request
 
-BASE = "https://cdn.jsdelivr.net/gh/whoisdon/togas@main/api/v1/"
+BASE = "https://whoisdon.github.io/togas/api/v1/"
 cnj = json.load(urllib.request.urlopen(BASE + "cnj.json"))
 
 digitos = re.sub(r"\D", "", "0601234-56.2024.8.04.0001")

@@ -1,6 +1,6 @@
 import unittest
 
-from togas.sincronizacao import categoria, limpar_cargo, limpar_matricula
+from togas.sincronizacao import categoria, limpar_cargo, limpar_matricula, limpar_texto
 
 
 class TestCategoria(unittest.TestCase):
@@ -33,6 +33,10 @@ class TestCategoria(unittest.TestCase):
 
 
 class TestLimpeza(unittest.TestCase):
+    def test_texto_sem_quebras_nem_espacos_repetidos(self):
+        self.assertEqual(limpar_texto(" FULANO\r\nDE  TAL\t"), "FULANO DE TAL")
+        self.assertEqual(limpar_texto(None), "")
+
     def test_cargo_sem_conteudo(self):
         for cargo in ("0", "-", "30980068", "DESCONHECIDO", "Sem cargo", ""):
             self.assertEqual(limpar_cargo(cargo), "", cargo)
