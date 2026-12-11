@@ -1,0 +1,43 @@
+{
+  "nome": "togas",
+  "versao_api": "1",
+  "versao_pacote": "0.1.0",
+  "referencia": "2026-10",
+  "totais": {
+    "orgaos": {
+      "ministerio_publico": 30,
+      "tribunal": 92
+    },
+    "pessoas": 58436,
+    "por_categoria": {
+      "magistrado": 43983,
+      "membro_mp": 14453
+    },
+    "na_fonte": 39957,
+    "fora_da_fonte": 18479,
+    "mesclados": 0
+  },
+  "licenca": {
+    "dados": "CC-BY-4.0",
+    "codigo": "MIT"
+  },
+  "fonte": {
+    "nome": "DadosJusBr",
+    "url": "https://dadosjusbr.org",
+    "licenca": "CC-BY-4.0",
+    "descricao": "Dados de pessoal publicados nos portais de transparência de tribunais e Ministérios Públicos."
+  },
+  "recursos": {
+    "orgaos": "orgaos.json",
+    "orgao": "orgaos/{sigla}.json",
+    "indice": "indices/{sigla}.json",
+    "pessoa": "pessoas/{sigla}/{id}.json",
+    "pessoas": "pessoas.json",
+    "redirecionamentos": "redirecionamentos.json",
+    "cnj": "cnj.json",
+    "esquemas": [
+      "schemas/pessoa.schema.json",
+      "schemas/orgao.schema.json"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+name: validar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes
+        run: python -m unittest discover -s tests
+      - name: Registro da base, para garantir que nenhum identificador sumiu
+        if: github.event_name == 'pull_request'
+        run: git show "origin/${{ github.base_ref }}:dados/pessoas.csv" > /tmp/base.csv || true
+      - name: Validar registro e contribuições
+        run: |
+          if [ -s /tmp/base.csv ]; then
+            python -m togas validar --base /tmp/base.csv
+          else
+            python -m togas validar
+          fi
+      - name: API gerada está em dia
+        run: |
+          python -m togas publicar
+          if [ -n "$(git status --porcelain -- api/)" ]; then
+            echo "Rode python -m togas publicar e inclua a pasta api/ no commit."
+            git status --short -- api/ | head -20
+            exit 1
+          fi

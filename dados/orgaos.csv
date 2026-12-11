@@ -1,0 +1,123 @@
+sigla,nome,tipo,segmento,uf,codigos_cnj,ultimo_mes_fonte
+MPAC,Ministério Público do Estado do Acre,ministerio_publico,Estadual,AC,,2025-12
+MPAL,Ministério Público do Estado de Alagoas,ministerio_publico,Estadual,AL,,2025-12
+MPAM,Ministério Público do Estado do Amazonas,ministerio_publico,Estadual,AM,,2026-10
+MPAP,Ministério Público do Estado do Amapá,ministerio_publico,Estadual,AP,,2025-09
+MPBA,Ministério Público da Bahia,ministerio_publico,Estadual,BA,,2025-12
+MPCE,Ministério Publico do Ceará,ministerio_publico,Estadual,CE,,2026-10
+MPDFT,Ministério Público do Distrito Federal e dos Territórios,ministerio_publico,Estadual,DF,,2026-10
+MPES,Ministério Público do Estado do Espírito Santo,ministerio_publico,Estadual,ES,,2025-12
+MPF,Ministério Público Federal,ministerio_publico,Federal,,,2026-10
+MPGO,Ministério Público do Estado de Goiás,ministerio_publico,Estadual,GO,,2025-11
+MPM,Ministério Público Militar,ministerio_publico,Militar,,,2026-10
+MPMA,Ministério Público do Estado do Maranhão,ministerio_publico,Estadual,MA,,2025-12
+MPMG,Ministério Público do Estado de Minas Gerais,ministerio_publico,Estadual,MG,,2025-12
+MPMS,Ministério Público do Mato Grosso do Sul,ministerio_publico,Estadual,MS,,2023-10
+MPMT,Ministério Público do Estado de Mato Grosso,ministerio_publico,Estadual,MT,,2025-12
+MPPA,Ministério Público do Estado do Pará,ministerio_publico,Estadual,PA,,2024-10
+MPPB,Ministério Público Da Paraíba,ministerio_publico,Estadual,PB,,2026-04
+MPPE,Ministério Público de Pernambuco,ministerio_publico,Estadual,PE,,2025-11
+MPPI,Ministério Público do Piauí,ministerio_publico,Estadual,PI,,2025-12
+MPPR,Ministério Público do Paraná,ministerio_publico,Estadual,PR,,2025-11
+MPRJ,Ministério Público do Estado do Rio de Janeiro,ministerio_publico,Estadual,RJ,,2025-12
+MPRN,Ministério Público do Rio Grande do Norte,ministerio_publico,Estadual,RN,,2025-08
+MPRO,Ministério Público do Estado de Rondônia,ministerio_publico,Estadual,RO,,2025-07
+MPRR,Ministério Público do Estado de Roraima,ministerio_publico,Estadual,RR,,2024-11
+MPRS,Ministério Público do Estado do Rio Grande do Sul,ministerio_publico,Estadual,RS,,2025-08
+MPSC,Ministério Público do Estado de Santa Catarina,ministerio_publico,Estadual,SC,,
+MPSE,Ministério Público de Sergipe,ministerio_publico,Estadual,SE,,2024-12
+MPSP,Ministério Público do Estado de São Paulo,ministerio_publico,Estadual,SP,,2025-12
+MPT,Ministério Público do Trabalho,ministerio_publico,Trabalho,,,2025-09
+MPTO,Ministério Público do Estado do Tocantins,ministerio_publico,Estadual,TO,,2024-09
+STF,Supremo Tribunal Federal,tribunal,Superior,,1.00,2026-08
+STJ,Superior Tribunal de Justiça,tribunal,Superior,,3.00,2026-09
+STM,Superior Tribunal Militar,tribunal,Superior,,7.00 7.01 7.02 7.03 7.04 7.05 7.06 7.07 7.08 7.09 7.10 7.11 7.12,2026-09
+TJAC,Tribunal de Justiça do Acre,tribunal,Estadual,AC,8.01,2026-09
+TJAL,Tribunal de Justiça do Estado de Alagoas,tribunal,Estadual,AL,8.02,2026-09
+TJAM,Tribunal de Justiça do Estado do Amazonas,tribunal,Estadual,AM,8.04,2026-09
+TJAP,Tribunal de Justiça do Estado do Amapá,tribunal,Estadual,AP,8.03,2026-09
+TJBA,Tribunal de Justiça do Estado da Bahia,tribunal,Estadual,BA,8.05,2026-09
+TJCE,Tribunal de Justiça do Estado do Ceará,tribunal,Estadual,CE,8.06,2026-07
+TJDFT,Tribunal de Justiça do Distrito Federal e dos Territórios,tribunal,Estadual,DF,8.07,2026-09
+TJES,Tribunal de Justiça do Estado do Espírito Santo,tribunal,Estadual,ES,8.08,2026-09
+TJGO,Tribunal de Justiça do Estado do Goiás,tribunal,Estadual,GO,8.09,2026-09
+TJMA,Tribunal de Justiça do Estado do Maranhão,tribunal,Estadual,MA,8.10,2026-09
+TJMG,Tribunal de Justiça de Estado de Minas Gerais,tribunal,Estadual,MG,8.13,2026-02
+TJMMG,Tribunal de Justiça Militar de Minas Gerais,tribunal,Militar,MG,9.13,2026-09
+TJMRS,Tribunal de Justiça Militar do Rio Grande do Sul,tribunal,Militar,RS,9.21,2026-09
+TJMS,Tribunal de Justiça de Mato Grosso do Sul,tribunal,Estadual,MS,8.12,2026-09
+TJMSP,Tribunal de Justiça Militar de São Paulo,tribunal,Militar,SP,9.26,2026-09
+TJMT,Tribunal de Justiça do Estado de Mato Grosso,tribunal,Estadual,MT,8.11,2026-07
+TJPA,Tribunal de Justiça do Estado do Pará,tribunal,Estadual,PA,8.14,2026-09
+TJPB,Tribunal de Justiça do Estado da Paraíba,tribunal,Estadual,PB,8.15,2026-09
+TJPE,Tribunal de Justiça de Pernambuco,tribunal,Estadual,PE,8.17,2026-09
+TJPI,Tribunal de Justiça do Piauí,tribunal,Estadual,PI,8.18,2026-08
+TJPR,Tribunal de Justiça do Estado do Paraná,tribunal,Estadual,PR,8.16,2026-09
+TJRJ,Tribunal de Justiça do Estado do Rio de Janeiro,tribunal,Estadual,RJ,8.19,2026-09
+TJRN,Tribunal de Justiça do Estado do Rio Grande do Norte,tribunal,Estadual,RN,8.20,2026-09
+TJRO,Tribunal de Justiça do Estado de Rondônia,tribunal,Estadual,RO,8.22,2026-09
+TJRR,Tribunal de Justiça de Roraima,tribunal,Estadual,RR,8.23,2026-09
+TJRS,Tribunal de Justiça do Estado do Rio Grande do Sul,tribunal,Estadual,RS,8.21,2026-09
+TJSC,Tribunal de Justiça de Santa Catarina,tribunal,Estadual,SC,8.24,2026-09
+TJSE,Tribunal de Justiça do Estado de Sergipe,tribunal,Estadual,SE,8.25,2026-09
+TJSP,Tribunal de Justiça de São Paulo,tribunal,Estadual,SP,8.26,2026-09
+TJTO,Tribunal de Justiça do Estado do Tocantins,tribunal,Estadual,TO,8.27,2026-08
+TREAC,Tribunal Regional Eleitoral do Acre,tribunal,Eleitoral,AC,6.01,2026-06
+TREAL,Tribunal Regional Eleitoral de Alagoas,tribunal,Eleitoral,AL,6.02,2026-09
+TREAM,Tribunal Regional Eleitoral do Amazonas,tribunal,Eleitoral,AM,6.04,2026-09
+TREAP,Tribunal Regional Eleitoral do Amapá,tribunal,Eleitoral,AP,6.03,2026-09
+TREBA,Tribunal Regional Eleitoral da Bahia,tribunal,Eleitoral,BA,6.05,2026-09
+TRECE,Tribunal Regional Eleitoral do Ceará,tribunal,Eleitoral,CE,6.06,2025-04
+TREDF,Tribunal Regional Eleitoral do Distrito Federal,tribunal,Eleitoral,DF,6.07,2026-09
+TREES,Tribunal Regional Eleitoral do Espírito Santo,tribunal,Eleitoral,ES,6.08,2025-12
+TREGO,Tribunal Regional Eleitoral de Goiás,tribunal,Eleitoral,GO,6.09,2026-09
+TREMA,Tribunal Regional Eleitoral do Maranhão,tribunal,Eleitoral,MA,6.10,2026-08
+TREMG,Tribunal Regional Eleitoral de Minas Gerais,tribunal,Eleitoral,MG,6.13,2026-09
+TREMS,Tribunal Regional Eleitoral do Mato Grosso do Sul,tribunal,Eleitoral,MS,6.12,2026-09
+TREMT,Tribunal Regional Eleitoral de Mato Grosso,tribunal,Eleitoral,MT,6.11,2026-09
+TREPA,Tribunal Regional Eleitoral do Pará,tribunal,Eleitoral,PA,6.14,2026-06
+TREPB,Tribunal Regional Eleitoral da Paraíba,tribunal,Eleitoral,PB,6.15,2026-08
+TREPE,Tribunal Regional Eleitoral de Pernambuco,tribunal,Eleitoral,PE,6.17,2026-03
+TREPI,Tribunal Regional Eleitoral do Piauí,tribunal,Eleitoral,PI,6.18,2026-08
+TREPR,Tribunal Regional Eleitoral do Paraná,tribunal,Eleitoral,PR,6.16,2026-10
+TRERJ,Tribunal Regional Eleitoral do Rio de Janeiro,tribunal,Eleitoral,RJ,6.19,2026-08
+TRERN,Tribunal Regional Eleitoral do Rio Grande do Norte,tribunal,Eleitoral,RN,6.20,2026-09
+TRERO,Tribunal Regional Eleitoral de Rondônia,tribunal,Eleitoral,RO,6.22,2026-09
+TRERR,Tribunal Regional Eleitoral de Roraima,tribunal,Eleitoral,RR,6.23,2026-02
+TRERS,Tribunal Regional Eleitoral do Rio Grande do Sul,tribunal,Eleitoral,RS,6.21,2025-12
+TRESC,Tribunal Regional Eleitoral de Santa Catarina,tribunal,Eleitoral,SC,6.24,2026-09
+TRESE,Tribunal Regional Eleitoral de Sergipe,tribunal,Eleitoral,SE,6.25,2026-09
+TRESP,Tribunal Regional Eleitoral de São Paulo,tribunal,Eleitoral,SP,6.26,2026-09
+TRETO,Tribunal Regional Eleitoral de Tocantins,tribunal,Eleitoral,TO,6.27,2026-09
+TRF1,Tribunal Regional Federal da 1ª Região,tribunal,Federal,,4.01,2026-09
+TRF2,Tribunal Regional Federal da 2ª Região,tribunal,Federal,,4.02,2026-09
+TRF3,Tribunal Regional Federal da 3ª Região,tribunal,Federal,,4.03,2025-06
+TRF4,Tribunal Regional Federal da 4ª Região,tribunal,Federal,,4.04,2026-09
+TRF5,Tribunal Regional Federal da 5ª Região,tribunal,Federal,,4.05,2026-07
+TRF6,Tribunal Regional Federal da 6ª Região,tribunal,Federal,,4.06,2026-08
+TRT1,Tribunal Regional do Trabalho da 1ª Região,tribunal,Trabalho,,5.01,2026-10
+TRT10,Tribunal Regional do Trabalho da 10ª Região,tribunal,Trabalho,,5.10,2026-09
+TRT11,Tribunal Regional do Trabalho da 11ª Região,tribunal,Trabalho,,5.11,2026-08
+TRT12,Tribunal Regional do Trabalho da 12ª Região,tribunal,Trabalho,,5.12,2026-09
+TRT13,Tribunal Regional do Trabalho da 13ª Região,tribunal,Trabalho,,5.13,2026-10
+TRT14,Tribunal Regional do Trabalho da 14ª Região,tribunal,Trabalho,,5.14,2026-09
+TRT15,Tribunal Regional do Trabalho da 15ª Região,tribunal,Trabalho,,5.15,2026-10
+TRT16,Tribunal Regional do Trabalho da 16ª Região,tribunal,Trabalho,,5.16,2026-09
+TRT17,Tribunal Regional do Trabalho da 17ª Região,tribunal,Trabalho,,5.17,2026-08
+TRT18,Tribunal Regional do Trabalho da 18ª Região,tribunal,Trabalho,,5.18,2025-11
+TRT19,Tribunal Regional do Trabalho da 19ª Região,tribunal,Trabalho,,5.19,2026-09
+TRT2,Tribunal Regional do Trabalho da 2ª Região,tribunal,Trabalho,,5.02,2026-08
+TRT20,Tribunal Regional do Trabalho da 20ª Região,tribunal,Trabalho,,5.20,2026-10
+TRT21,Tribunal Regional do Trabalho da 21ª Região,tribunal,Trabalho,,5.21,2026-01
+TRT22,Tribunal Regional do Trabalho da 22ª Região,tribunal,Trabalho,,5.22,2026-01
+TRT23,Tribunal Regional do Trabalho da 23ª Região,tribunal,Trabalho,,5.23,2026-09
+TRT24,Tribunal Regional do Trabalho da 24ª Região,tribunal,Trabalho,,5.24,2026-09
+TRT3,Tribunal Regional do Trabalho da 3ª Região,tribunal,Trabalho,,5.03,2026-09
+TRT4,Tribunal Regional do Trabalho da 4ª Região,tribunal,Trabalho,,5.04,2026-09
+TRT5,Tribunal Regional do Trabalho da 5ª Região,tribunal,Trabalho,,5.05,2026-09
+TRT6,Tribunal Regional do Trabalho da 6ª Região,tribunal,Trabalho,,5.06,2026-09
+TRT7,Tribunal Regional do Trabalho da 7ª Região,tribunal,Trabalho,,5.07,2026-09
+TRT8,Tribunal Regional do Trabalho da 8ª Região,tribunal,Trabalho,,5.08,2026-09
+TRT9,Tribunal Regional do Trabalho da 9ª Região,tribunal,Trabalho,,5.09,2026-09
+TSE,Tribunal Superior Eleitoral,tribunal,Superior,,6.00,2026-09
+TST,Tribunal Superior do Trabalho,tribunal,Superior,,5.00,2026-09

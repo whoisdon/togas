@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "orgao.schema.json",
+  "title": "Órgão",
+  "type": "object",
+  "required": [
+    "sigla",
+    "nome",
+    "tipo",
+    "total"
+  ],
+  "properties": {
+    "sigla": {
+      "type": "string"
+    },
+    "nome": {
+      "type": "string"
+    },
+    "tipo": {
+      "enum": [
+        "tribunal",
+        "ministerio_publico"
+      ]
+    },
+    "segmento": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "uf": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "codigos_cnj": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\d\\.\\d{2}$"
+      }
+    },
+    "ultimo_mes_fonte": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "total": {
+      "type": "integer"
+    },
+    "na_fonte": {
+      "type": "integer"
+    },
+    "por_categoria": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      }
+    },
+    "arquivos": {
+      "type": "object"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+name: atualizar
+
+on:
+  schedule:
+    - cron: "0 9 5 * *"   # dia 5 de cada mês, 6h no horário de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sincronizar os últimos seis meses
+        run: |
+          DESDE=$(date -d "$(date +%Y-%m-01) -6 months" +%Y-%m)
+          python -m togas sincronizar --desde "$DESDE" --paralelo 8
+          python -m togas validar
+          python -m togas publicar
+      - name: Abrir pull request se houve mudança
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain -- dados api)" ]; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          MES=$(date +%Y-%m)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "atualizacao/$MES"
+          git add dados api
+          git commit -m "dados: atualização mensal $MES"
+          git push -u origin "atualizacao/$MES"
+          gh pr create --title "Atualização mensal $MES" \
+            --body "Atualização automática a partir do DadosJusBr. Antes do merge, revise os novos identificadores e os casos em dados/revisao/homonimos.csv."

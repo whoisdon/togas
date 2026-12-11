@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pessoa.schema.json",
+  "title": "Pessoa",
+  "description": "Magistrado ou membro do Ministério Público.",
+  "type": "object",
+  "required": [
+    "id",
+    "orgao",
+    "categoria",
+    "nome",
+    "nome_normalizado",
+    "situacao",
+    "origem"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]+-\\d{5}$",
+      "description": "Identificador estável formado pela sigla do órgão e uma sequência."
+    },
+    "orgao": {
+      "type": "string",
+      "description": "Sigla do órgão."
+    },
+    "categoria": {
+      "enum": [
+        "magistrado",
+        "membro_mp"
+      ]
+    },
+    "nome": {
+      "type": "string",
+      "description": "Nome para exibição, com acentos quando houver grafia aprovada."
+    },
+    "nome_fonte": {
+      "type": "string",
+      "description": "Nome como publicado pela fonte."
+    },
+    "nome_normalizado": {
+      "type": "string",
+      "description": "Chave de comparação: maiúsculas, sem acentos e sem títulos."
+    },
+    "cargo": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Cargo no último mês em que apareceu na fonte."
+    },
+    "lotacao": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Local de trabalho informado pelo órgão."
+    },
+    "matricula": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Matrícula funcional, quando o órgão a publica."
+    },
+    "situacao": {
+      "enum": [
+        "na_fonte",
+        "fora_da_fonte"
+      ]
+    },
+    "fora_da_fonte_desde": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+      "description": "Primeiro mês em que deixou de aparecer na fonte."
+    },
+    "primeiro_mes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "ultimo_mes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "apelidos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "origem": {
+      "enum": [
+        "dadosjusbr",
+        "contribuicao"
+      ]
+    },
+    "homonimo_suspeito": {
+      "type": "boolean"
+    },
+    "redirecionado_para": {
+      "type": "string",
+      "description": "Presente apenas em ids mesclados: id que passou a valer."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "togas",
+  "title": "Togas: catálogo aberto de magistrados e membros do Ministério Público do Brasil",
+  "homepage": "https://github.com/whoisdon/togas",
+  "version": "0.1.0",
+  "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0"}],
+  "sources": [{"title": "DadosJusBr", "path": "https://dadosjusbr.org"}],
+  "resources": [
+    {
+      "name": "pessoas",
+      "path": "dados/pessoas.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": ["id"],
+        "foreignKeys": [{"fields": ["orgao"], "reference": {"resource": "orgaos", "fields": ["sigla"]}}],
+        "fields": [
+          {"name": "id", "type": "string", "constraints": {"required": true, "unique": true, "pattern": "^[A-Z0-9]+-\\d{5}$"}},
+          {"name": "orgao", "type": "string"},
+          {"name": "categoria", "type": "string", "constraints": {"enum": ["magistrado", "membro_mp"]}},
+          {"name": "nome_fonte", "type": "string"},
+          {"name": "nome_normalizado", "type": "string"},
+          {"name": "cargo", "type": "string"},
+          {"name": "lotacao", "type": "string"},
+          {"name": "matricula", "type": "string"},
+          {"name": "primeiro_mes", "type": "yearmonth"},
+          {"name": "ultimo_mes", "type": "yearmonth"},
+          {"name": "origem", "type": "string", "constraints": {"enum": ["dadosjusbr", "contribuicao"]}},
+          {"name": "homonimo_suspeito", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "orgaos",
+      "path": "dados/orgaos.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": ["sigla"],
+        "fields": [
+          {"name": "sigla", "type": "string"},
+          {"name": "nome", "type": "string"},
+          {"name": "tipo", "type": "string", "constraints": {"enum": ["tribunal", "ministerio_publico"]}},
+          {"name": "segmento", "type": "string"},
+          {"name": "uf", "type": "string"},
+          {"name": "codigos_cnj", "type": "string"},
+          {"name": "ultimo_mes_fonte", "type": "yearmonth"}
+        ]
+      }
+    }
+  ]
+}

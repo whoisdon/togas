@@ -1,0 +1,2392 @@
+{
+  "orgaos": [
+    {
+      "sigla": "MPAC",
+      "nome": "Ministério Público do Estado do Acre",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "AC",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 105,
+      "na_fonte": 90,
+      "por_categoria": {
+        "membro_mp": 105
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpac.json",
+        "indice": "indices/mpac.json"
+      }
+    },
+    {
+      "sigla": "MPAL",
+      "nome": "Ministério Público do Estado de Alagoas",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "AL",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 166,
+      "na_fonte": 145,
+      "por_categoria": {
+        "membro_mp": 166
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpal.json",
+        "indice": "indices/mpal.json"
+      }
+    },
+    {
+      "sigla": "MPAM",
+      "nome": "Ministério Público do Estado do Amazonas",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "AM",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 245,
+      "na_fonte": 194,
+      "por_categoria": {
+        "membro_mp": 245
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpam.json",
+        "indice": "indices/mpam.json"
+      }
+    },
+    {
+      "sigla": "MPAP",
+      "nome": "Ministério Público do Estado do Amapá",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "AP",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-09",
+      "total": 107,
+      "na_fonte": 76,
+      "por_categoria": {
+        "membro_mp": 107
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpap.json",
+        "indice": "indices/mpap.json"
+      }
+    },
+    {
+      "sigla": "MPBA",
+      "nome": "Ministério Público da Bahia",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "BA",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 698,
+      "na_fonte": 630,
+      "por_categoria": {
+        "membro_mp": 698
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpba.json",
+        "indice": "indices/mpba.json"
+      }
+    },
+    {
+      "sigla": "MPCE",
+      "nome": "Ministério Publico do Ceará",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "CE",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 546,
+      "na_fonte": 499,
+      "por_categoria": {
+        "membro_mp": 546
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpce.json",
+        "indice": "indices/mpce.json"
+      }
+    },
+    {
+      "sigla": "MPDFT",
+      "nome": "Ministério Público do Distrito Federal e dos Territórios",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "DF",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 446,
+      "na_fonte": 377,
+      "por_categoria": {
+        "membro_mp": 446
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpdft.json",
+        "indice": "indices/mpdft.json"
+      }
+    },
+    {
+      "sigla": "MPES",
+      "nome": "Ministério Público do Estado do Espírito Santo",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "ES",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 285,
+      "na_fonte": 259,
+      "por_categoria": {
+        "membro_mp": 285
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpes.json",
+        "indice": "indices/mpes.json"
+      }
+    },
+    {
+      "sigla": "MPF",
+      "nome": "Ministério Público Federal",
+      "tipo": "ministerio_publico",
+      "segmento": "Federal",
+      "uf": null,
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 1340,
+      "na_fonte": 1119,
+      "por_categoria": {
+        "membro_mp": 1340
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpf.json",
+        "indice": "indices/mpf.json"
+      }
+    },
+    {
+      "sigla": "MPGO",
+      "nome": "Ministério Público do Estado de Goiás",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "GO",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-11",
+      "total": 542,
+      "na_fonte": 449,
+      "por_categoria": {
+        "membro_mp": 542
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpgo.json",
+        "indice": "indices/mpgo.json"
+      }
+    },
+    {
+      "sigla": "MPM",
+      "nome": "Ministério Público Militar",
+      "tipo": "ministerio_publico",
+      "segmento": "Militar",
+      "uf": null,
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 95,
+      "na_fonte": 78,
+      "por_categoria": {
+        "membro_mp": 95
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpm.json",
+        "indice": "indices/mpm.json"
+      }
+    },
+    {
+      "sigla": "MPMA",
+      "nome": "Ministério Público do Estado do Maranhão",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "MA",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 360,
+      "na_fonte": 311,
+      "por_categoria": {
+        "membro_mp": 360
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpma.json",
+        "indice": "indices/mpma.json"
+      }
+    },
+    {
+      "sigla": "MPMG",
+      "nome": "Ministério Público do Estado de Minas Gerais",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "MG",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 1399,
+      "na_fonte": 1157,
+      "por_categoria": {
+        "membro_mp": 1399
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpmg.json",
+        "indice": "indices/mpmg.json"
+      }
+    },
+    {
+      "sigla": "MPMS",
+      "nome": "Ministério Público do Mato Grosso do Sul",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "MS",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2023-10",
+      "total": 247,
+      "na_fonte": 218,
+      "por_categoria": {
+        "membro_mp": 247
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpms.json",
+        "indice": "indices/mpms.json"
+      }
+    },
+    {
+      "sigla": "MPMT",
+      "nome": "Ministério Público do Estado de Mato Grosso",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "MT",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 318,
+      "na_fonte": 0,
+      "por_categoria": {
+        "membro_mp": 318
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpmt.json",
+        "indice": "indices/mpmt.json"
+      }
+    },
+    {
+      "sigla": "MPPA",
+      "nome": "Ministério Público do Estado do Pará",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "PA",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2024-10",
+      "total": 395,
+      "na_fonte": 375,
+      "por_categoria": {
+        "membro_mp": 395
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mppa.json",
+        "indice": "indices/mppa.json"
+      }
+    },
+    {
+      "sigla": "MPPB",
+      "nome": "Ministério Público Da Paraíba",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "PB",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2026-04",
+      "total": 322,
+      "na_fonte": 211,
+      "por_categoria": {
+        "membro_mp": 322
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mppb.json",
+        "indice": "indices/mppb.json"
+      }
+    },
+    {
+      "sigla": "MPPE",
+      "nome": "Ministério Público de Pernambuco",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "PE",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-11",
+      "total": 763,
+      "na_fonte": 470,
+      "por_categoria": {
+        "membro_mp": 763
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mppe.json",
+        "indice": "indices/mppe.json"
+      }
+    },
+    {
+      "sigla": "MPPI",
+      "nome": "Ministério Público do Piauí",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "PI",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 258,
+      "na_fonte": 168,
+      "por_categoria": {
+        "membro_mp": 258
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mppi.json",
+        "indice": "indices/mppi.json"
+      }
+    },
+    {
+      "sigla": "MPPR",
+      "nome": "Ministério Público do Paraná",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "PR",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-11",
+      "total": 986,
+      "na_fonte": 809,
+      "por_categoria": {
+        "membro_mp": 986
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mppr.json",
+        "indice": "indices/mppr.json"
+      }
+    },
+    {
+      "sigla": "MPRJ",
+      "nome": "Ministério Público do Estado do Rio de Janeiro",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "RJ",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 1015,
+      "na_fonte": 890,
+      "por_categoria": {
+        "membro_mp": 1015
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mprj.json",
+        "indice": "indices/mprj.json"
+      }
+    },
+    {
+      "sigla": "MPRN",
+      "nome": "Ministério Público do Rio Grande do Norte",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "RN",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-08",
+      "total": 265,
+      "na_fonte": 245,
+      "por_categoria": {
+        "membro_mp": 265
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mprn.json",
+        "indice": "indices/mprn.json"
+      }
+    },
+    {
+      "sigla": "MPRO",
+      "nome": "Ministério Público do Estado de Rondônia",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "RO",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-07",
+      "total": 183,
+      "na_fonte": 150,
+      "por_categoria": {
+        "membro_mp": 183
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpro.json",
+        "indice": "indices/mpro.json"
+      }
+    },
+    {
+      "sigla": "MPRR",
+      "nome": "Ministério Público do Estado de Roraima",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "RR",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2024-11",
+      "total": 51,
+      "na_fonte": 50,
+      "por_categoria": {
+        "membro_mp": 51
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mprr.json",
+        "indice": "indices/mprr.json"
+      }
+    },
+    {
+      "sigla": "MPRS",
+      "nome": "Ministério Público do Estado do Rio Grande do Sul",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "RS",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-08",
+      "total": 0,
+      "na_fonte": 0,
+      "por_categoria": {},
+      "arquivos": {
+        "pessoas": "orgaos/mprs.json",
+        "indice": "indices/mprs.json"
+      }
+    },
+    {
+      "sigla": "MPSC",
+      "nome": "Ministério Público do Estado de Santa Catarina",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "SC",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": null,
+      "total": 0,
+      "na_fonte": 0,
+      "por_categoria": {},
+      "arquivos": {
+        "pessoas": "orgaos/mpsc.json",
+        "indice": "indices/mpsc.json"
+      }
+    },
+    {
+      "sigla": "MPSE",
+      "nome": "Ministério Público de Sergipe",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "SE",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2024-12",
+      "total": 154,
+      "na_fonte": 139,
+      "por_categoria": {
+        "membro_mp": 154
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpse.json",
+        "indice": "indices/mpse.json"
+      }
+    },
+    {
+      "sigla": "MPSP",
+      "nome": "Ministério Público do Estado de São Paulo",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "SP",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 2183,
+      "na_fonte": 2006,
+      "por_categoria": {
+        "membro_mp": 2183
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpsp.json",
+        "indice": "indices/mpsp.json"
+      }
+    },
+    {
+      "sigla": "MPT",
+      "nome": "Ministério Público do Trabalho",
+      "tipo": "ministerio_publico",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2025-09",
+      "total": 834,
+      "na_fonte": 776,
+      "por_categoria": {
+        "membro_mp": 834
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpt.json",
+        "indice": "indices/mpt.json"
+      }
+    },
+    {
+      "sigla": "MPTO",
+      "nome": "Ministério Público do Estado do Tocantins",
+      "tipo": "ministerio_publico",
+      "segmento": "Estadual",
+      "uf": "TO",
+      "codigos_cnj": [],
+      "ultimo_mes_fonte": "2024-09",
+      "total": 145,
+      "na_fonte": 138,
+      "por_categoria": {
+        "membro_mp": 145
+      },
+      "arquivos": {
+        "pessoas": "orgaos/mpto.json",
+        "indice": "indices/mpto.json"
+      }
+    },
+    {
+      "sigla": "STF",
+      "nome": "Supremo Tribunal Federal",
+      "tipo": "tribunal",
+      "segmento": "Superior",
+      "uf": null,
+      "codigos_cnj": [
+        "1.00"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 15,
+      "na_fonte": 10,
+      "por_categoria": {
+        "magistrado": 15
+      },
+      "arquivos": {
+        "pessoas": "orgaos/stf.json",
+        "indice": "indices/stf.json"
+      }
+    },
+    {
+      "sigla": "STJ",
+      "nome": "Superior Tribunal de Justiça",
+      "tipo": "tribunal",
+      "segmento": "Superior",
+      "uf": null,
+      "codigos_cnj": [
+        "3.00"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 706,
+      "na_fonte": 329,
+      "por_categoria": {
+        "magistrado": 706
+      },
+      "arquivos": {
+        "pessoas": "orgaos/stj.json",
+        "indice": "indices/stj.json"
+      }
+    },
+    {
+      "sigla": "STM",
+      "nome": "Superior Tribunal Militar",
+      "tipo": "tribunal",
+      "segmento": "Superior",
+      "uf": null,
+      "codigos_cnj": [
+        "7.00",
+        "7.01",
+        "7.02",
+        "7.03",
+        "7.04",
+        "7.05",
+        "7.06",
+        "7.07",
+        "7.08",
+        "7.09",
+        "7.10",
+        "7.11",
+        "7.12"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 73,
+      "na_fonte": 57,
+      "por_categoria": {
+        "magistrado": 73
+      },
+      "arquivos": {
+        "pessoas": "orgaos/stm.json",
+        "indice": "indices/stm.json"
+      }
+    },
+    {
+      "sigla": "TJAC",
+      "nome": "Tribunal de Justiça do Acre",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "AC",
+      "codigos_cnj": [
+        "8.01"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 139,
+      "na_fonte": 107,
+      "por_categoria": {
+        "magistrado": 139
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjac.json",
+        "indice": "indices/tjac.json"
+      }
+    },
+    {
+      "sigla": "TJAL",
+      "nome": "Tribunal de Justiça do Estado de Alagoas",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "AL",
+      "codigos_cnj": [
+        "8.02"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 315,
+      "na_fonte": 249,
+      "por_categoria": {
+        "magistrado": 315
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjal.json",
+        "indice": "indices/tjal.json"
+      }
+    },
+    {
+      "sigla": "TJAM",
+      "nome": "Tribunal de Justiça do Estado do Amazonas",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "AM",
+      "codigos_cnj": [
+        "8.04"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 293,
+      "na_fonte": 215,
+      "por_categoria": {
+        "magistrado": 293
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjam.json",
+        "indice": "indices/tjam.json"
+      }
+    },
+    {
+      "sigla": "TJAP",
+      "nome": "Tribunal de Justiça do Estado do Amapá",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "AP",
+      "codigos_cnj": [
+        "8.03"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 104,
+      "na_fonte": 75,
+      "por_categoria": {
+        "magistrado": 104
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjap.json",
+        "indice": "indices/tjap.json"
+      }
+    },
+    {
+      "sigla": "TJBA",
+      "nome": "Tribunal de Justiça do Estado da Bahia",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "BA",
+      "codigos_cnj": [
+        "8.05"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 840,
+      "na_fonte": 673,
+      "por_categoria": {
+        "magistrado": 840
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjba.json",
+        "indice": "indices/tjba.json"
+      }
+    },
+    {
+      "sigla": "TJCE",
+      "nome": "Tribunal de Justiça do Estado do Ceará",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "CE",
+      "codigos_cnj": [
+        "8.06"
+      ],
+      "ultimo_mes_fonte": "2026-07",
+      "total": 741,
+      "na_fonte": 598,
+      "por_categoria": {
+        "magistrado": 741
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjce.json",
+        "indice": "indices/tjce.json"
+      }
+    },
+    {
+      "sigla": "TJDFT",
+      "nome": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "DF",
+      "codigos_cnj": [
+        "8.07"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 525,
+      "na_fonte": 469,
+      "por_categoria": {
+        "magistrado": 525
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjdft.json",
+        "indice": "indices/tjdft.json"
+      }
+    },
+    {
+      "sigla": "TJES",
+      "nome": "Tribunal de Justiça do Estado do Espírito Santo",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "ES",
+      "codigos_cnj": [
+        "8.08"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 561,
+      "na_fonte": 412,
+      "por_categoria": {
+        "magistrado": 561
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjes.json",
+        "indice": "indices/tjes.json"
+      }
+    },
+    {
+      "sigla": "TJGO",
+      "nome": "Tribunal de Justiça do Estado do Goiás",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "GO",
+      "codigos_cnj": [
+        "8.09"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 807,
+      "na_fonte": 643,
+      "por_categoria": {
+        "magistrado": 807
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjgo.json",
+        "indice": "indices/tjgo.json"
+      }
+    },
+    {
+      "sigla": "TJMA",
+      "nome": "Tribunal de Justiça do Estado do Maranhão",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "MA",
+      "codigos_cnj": [
+        "8.10"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 529,
+      "na_fonte": 464,
+      "por_categoria": {
+        "magistrado": 529
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjma.json",
+        "indice": "indices/tjma.json"
+      }
+    },
+    {
+      "sigla": "TJMG",
+      "nome": "Tribunal de Justiça de Estado de Minas Gerais",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "MG",
+      "codigos_cnj": [
+        "8.13"
+      ],
+      "ultimo_mes_fonte": "2026-02",
+      "total": 1822,
+      "na_fonte": 1598,
+      "por_categoria": {
+        "magistrado": 1822
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjmg.json",
+        "indice": "indices/tjmg.json"
+      }
+    },
+    {
+      "sigla": "TJMMG",
+      "nome": "Tribunal de Justiça Militar de Minas Gerais",
+      "tipo": "tribunal",
+      "segmento": "Militar",
+      "uf": "MG",
+      "codigos_cnj": [
+        "9.13"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 33,
+      "na_fonte": 28,
+      "por_categoria": {
+        "magistrado": 33
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjmmg.json",
+        "indice": "indices/tjmmg.json"
+      }
+    },
+    {
+      "sigla": "TJMRS",
+      "nome": "Tribunal de Justiça Militar do Rio Grande do Sul",
+      "tipo": "tribunal",
+      "segmento": "Militar",
+      "uf": "RS",
+      "codigos_cnj": [
+        "9.21"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 28,
+      "na_fonte": 24,
+      "por_categoria": {
+        "magistrado": 28
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjmrs.json",
+        "indice": "indices/tjmrs.json"
+      }
+    },
+    {
+      "sigla": "TJMS",
+      "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "MS",
+      "codigos_cnj": [
+        "8.12"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 274,
+      "na_fonte": 227,
+      "por_categoria": {
+        "magistrado": 274
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjms.json",
+        "indice": "indices/tjms.json"
+      }
+    },
+    {
+      "sigla": "TJMSP",
+      "nome": "Tribunal de Justiça Militar de São Paulo",
+      "tipo": "tribunal",
+      "segmento": "Militar",
+      "uf": "SP",
+      "codigos_cnj": [
+        "9.26"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 21,
+      "na_fonte": 16,
+      "por_categoria": {
+        "magistrado": 21
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjmsp.json",
+        "indice": "indices/tjmsp.json"
+      }
+    },
+    {
+      "sigla": "TJMT",
+      "nome": "Tribunal de Justiça do Estado de Mato Grosso",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "MT",
+      "codigos_cnj": [
+        "8.11"
+      ],
+      "ultimo_mes_fonte": "2026-07",
+      "total": 539,
+      "na_fonte": 426,
+      "por_categoria": {
+        "magistrado": 539
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjmt.json",
+        "indice": "indices/tjmt.json"
+      }
+    },
+    {
+      "sigla": "TJPA",
+      "nome": "Tribunal de Justiça do Estado do Pará",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "PA",
+      "codigos_cnj": [
+        "8.14"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 601,
+      "na_fonte": 483,
+      "por_categoria": {
+        "magistrado": 601
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjpa.json",
+        "indice": "indices/tjpa.json"
+      }
+    },
+    {
+      "sigla": "TJPB",
+      "nome": "Tribunal de Justiça do Estado da Paraíba",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "PB",
+      "codigos_cnj": [
+        "8.15"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 345,
+      "na_fonte": 318,
+      "por_categoria": {
+        "magistrado": 345
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjpb.json",
+        "indice": "indices/tjpb.json"
+      }
+    },
+    {
+      "sigla": "TJPE",
+      "nome": "Tribunal de Justiça de Pernambuco",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "PE",
+      "codigos_cnj": [
+        "8.17"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 848,
+      "na_fonte": 732,
+      "por_categoria": {
+        "magistrado": 848
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjpe.json",
+        "indice": "indices/tjpe.json"
+      }
+    },
+    {
+      "sigla": "TJPI",
+      "nome": "Tribunal de Justiça do Piauí",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "PI",
+      "codigos_cnj": [
+        "8.18"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 235,
+      "na_fonte": 190,
+      "por_categoria": {
+        "magistrado": 235
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjpi.json",
+        "indice": "indices/tjpi.json"
+      }
+    },
+    {
+      "sigla": "TJPR",
+      "nome": "Tribunal de Justiça do Estado do Paraná",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "PR",
+      "codigos_cnj": [
+        "8.16"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 1542,
+      "na_fonte": 1202,
+      "por_categoria": {
+        "magistrado": 1542
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjpr.json",
+        "indice": "indices/tjpr.json"
+      }
+    },
+    {
+      "sigla": "TJRJ",
+      "nome": "Tribunal de Justiça do Estado do Rio de Janeiro",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "RJ",
+      "codigos_cnj": [
+        "8.19"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 1446,
+      "na_fonte": 1240,
+      "por_categoria": {
+        "magistrado": 1446
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjrj.json",
+        "indice": "indices/tjrj.json"
+      }
+    },
+    {
+      "sigla": "TJRN",
+      "nome": "Tribunal de Justiça do Estado do Rio Grande do Norte",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "RN",
+      "codigos_cnj": [
+        "8.20"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 300,
+      "na_fonte": 236,
+      "por_categoria": {
+        "magistrado": 300
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjrn.json",
+        "indice": "indices/tjrn.json"
+      }
+    },
+    {
+      "sigla": "TJRO",
+      "nome": "Tribunal de Justiça do Estado de Rondônia",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "RO",
+      "codigos_cnj": [
+        "8.22"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 285,
+      "na_fonte": 223,
+      "por_categoria": {
+        "magistrado": 285
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjro.json",
+        "indice": "indices/tjro.json"
+      }
+    },
+    {
+      "sigla": "TJRR",
+      "nome": "Tribunal de Justiça de Roraima",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "RR",
+      "codigos_cnj": [
+        "8.23"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 81,
+      "na_fonte": 64,
+      "por_categoria": {
+        "magistrado": 81
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjrr.json",
+        "indice": "indices/tjrr.json"
+      }
+    },
+    {
+      "sigla": "TJRS",
+      "nome": "Tribunal de Justiça do Estado do Rio Grande do Sul",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "RS",
+      "codigos_cnj": [
+        "8.21"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 1557,
+      "na_fonte": 1287,
+      "por_categoria": {
+        "magistrado": 1557
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjrs.json",
+        "indice": "indices/tjrs.json"
+      }
+    },
+    {
+      "sigla": "TJSC",
+      "nome": "Tribunal de Justiça de Santa Catarina",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "SC",
+      "codigos_cnj": [
+        "8.24"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 894,
+      "na_fonte": 782,
+      "por_categoria": {
+        "magistrado": 894
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjsc.json",
+        "indice": "indices/tjsc.json"
+      }
+    },
+    {
+      "sigla": "TJSE",
+      "nome": "Tribunal de Justiça do Estado de Sergipe",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "SE",
+      "codigos_cnj": [
+        "8.25"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 246,
+      "na_fonte": 218,
+      "por_categoria": {
+        "magistrado": 246
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjse.json",
+        "indice": "indices/tjse.json"
+      }
+    },
+    {
+      "sigla": "TJSP",
+      "nome": "Tribunal de Justiça de São Paulo",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "SP",
+      "codigos_cnj": [
+        "8.26"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 4041,
+      "na_fonte": 3553,
+      "por_categoria": {
+        "magistrado": 4041
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjsp.json",
+        "indice": "indices/tjsp.json"
+      }
+    },
+    {
+      "sigla": "TJTO",
+      "nome": "Tribunal de Justiça do Estado do Tocantins",
+      "tipo": "tribunal",
+      "segmento": "Estadual",
+      "uf": "TO",
+      "codigos_cnj": [
+        "8.27"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 174,
+      "na_fonte": 113,
+      "por_categoria": {
+        "magistrado": 174
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tjto.json",
+        "indice": "indices/tjto.json"
+      }
+    },
+    {
+      "sigla": "TREAC",
+      "nome": "Tribunal Regional Eleitoral do Acre",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "AC",
+      "codigos_cnj": [
+        "6.01"
+      ],
+      "ultimo_mes_fonte": "2026-06",
+      "total": 121,
+      "na_fonte": 24,
+      "por_categoria": {
+        "magistrado": 121
+      },
+      "arquivos": {
+        "pessoas": "orgaos/treac.json",
+        "indice": "indices/treac.json"
+      }
+    },
+    {
+      "sigla": "TREAL",
+      "nome": "Tribunal Regional Eleitoral de Alagoas",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "AL",
+      "codigos_cnj": [
+        "6.02"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 254,
+      "na_fonte": 59,
+      "por_categoria": {
+        "magistrado": 254
+      },
+      "arquivos": {
+        "pessoas": "orgaos/treal.json",
+        "indice": "indices/treal.json"
+      }
+    },
+    {
+      "sigla": "TREAM",
+      "nome": "Tribunal Regional Eleitoral do Amazonas",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "AM",
+      "codigos_cnj": [
+        "6.04"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 318,
+      "na_fonte": 72,
+      "por_categoria": {
+        "magistrado": 318
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tream.json",
+        "indice": "indices/tream.json"
+      }
+    },
+    {
+      "sigla": "TREAP",
+      "nome": "Tribunal Regional Eleitoral do Amapá",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "AP",
+      "codigos_cnj": [
+        "6.03"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 150,
+      "na_fonte": 25,
+      "por_categoria": {
+        "magistrado": 150
+      },
+      "arquivos": {
+        "pessoas": "orgaos/treap.json",
+        "indice": "indices/treap.json"
+      }
+    },
+    {
+      "sigla": "TREBA",
+      "nome": "Tribunal Regional Eleitoral da Bahia",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "BA",
+      "codigos_cnj": [
+        "6.05"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 652,
+      "na_fonte": 217,
+      "por_categoria": {
+        "magistrado": 652
+      },
+      "arquivos": {
+        "pessoas": "orgaos/treba.json",
+        "indice": "indices/treba.json"
+      }
+    },
+    {
+      "sigla": "TRECE",
+      "nome": "Tribunal Regional Eleitoral do Ceará",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "CE",
+      "codigos_cnj": [
+        "6.06"
+      ],
+      "ultimo_mes_fonte": "2025-04",
+      "total": 464,
+      "na_fonte": 154,
+      "por_categoria": {
+        "magistrado": 464
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trece.json",
+        "indice": "indices/trece.json"
+      }
+    },
+    {
+      "sigla": "TREDF",
+      "nome": "Tribunal Regional Eleitoral do Distrito Federal",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "DF",
+      "codigos_cnj": [
+        "6.07"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 206,
+      "na_fonte": 78,
+      "por_categoria": {
+        "magistrado": 206
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tredf.json",
+        "indice": "indices/tredf.json"
+      }
+    },
+    {
+      "sigla": "TREES",
+      "nome": "Tribunal Regional Eleitoral do Espírito Santo",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "ES",
+      "codigos_cnj": [
+        "6.08"
+      ],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 269,
+      "na_fonte": 69,
+      "por_categoria": {
+        "magistrado": 269
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trees.json",
+        "indice": "indices/trees.json"
+      }
+    },
+    {
+      "sigla": "TREGO",
+      "nome": "Tribunal Regional Eleitoral de Goiás",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "GO",
+      "codigos_cnj": [
+        "6.09"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 490,
+      "na_fonte": 104,
+      "por_categoria": {
+        "magistrado": 490
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trego.json",
+        "indice": "indices/trego.json"
+      }
+    },
+    {
+      "sigla": "TREMA",
+      "nome": "Tribunal Regional Eleitoral do Maranhão",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "MA",
+      "codigos_cnj": [
+        "6.10"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 417,
+      "na_fonte": 125,
+      "por_categoria": {
+        "magistrado": 417
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trema.json",
+        "indice": "indices/trema.json"
+      }
+    },
+    {
+      "sigla": "TREMG",
+      "nome": "Tribunal Regional Eleitoral de Minas Gerais",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "MG",
+      "codigos_cnj": [
+        "6.13"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 1091,
+      "na_fonte": 335,
+      "por_categoria": {
+        "magistrado": 1091
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tremg.json",
+        "indice": "indices/tremg.json"
+      }
+    },
+    {
+      "sigla": "TREMS",
+      "nome": "Tribunal Regional Eleitoral do Mato Grosso do Sul",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "MS",
+      "codigos_cnj": [
+        "6.12"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 237,
+      "na_fonte": 71,
+      "por_categoria": {
+        "magistrado": 237
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trems.json",
+        "indice": "indices/trems.json"
+      }
+    },
+    {
+      "sigla": "TREMT",
+      "nome": "Tribunal Regional Eleitoral de Mato Grosso",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "MT",
+      "codigos_cnj": [
+        "6.11"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 358,
+      "na_fonte": 123,
+      "por_categoria": {
+        "magistrado": 358
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tremt.json",
+        "indice": "indices/tremt.json"
+      }
+    },
+    {
+      "sigla": "TREPA",
+      "nome": "Tribunal Regional Eleitoral do Pará",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "PA",
+      "codigos_cnj": [
+        "6.14"
+      ],
+      "ultimo_mes_fonte": "2026-06",
+      "total": 387,
+      "na_fonte": 132,
+      "por_categoria": {
+        "magistrado": 387
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trepa.json",
+        "indice": "indices/trepa.json"
+      }
+    },
+    {
+      "sigla": "TREPB",
+      "nome": "Tribunal Regional Eleitoral da Paraíba",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "PB",
+      "codigos_cnj": [
+        "6.15"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 303,
+      "na_fonte": 91,
+      "por_categoria": {
+        "magistrado": 303
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trepb.json",
+        "indice": "indices/trepb.json"
+      }
+    },
+    {
+      "sigla": "TREPE",
+      "nome": "Tribunal Regional Eleitoral de Pernambuco",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "PE",
+      "codigos_cnj": [
+        "6.17"
+      ],
+      "ultimo_mes_fonte": "2026-03",
+      "total": 475,
+      "na_fonte": 138,
+      "por_categoria": {
+        "magistrado": 475
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trepe.json",
+        "indice": "indices/trepe.json"
+      }
+    },
+    {
+      "sigla": "TREPI",
+      "nome": "Tribunal Regional Eleitoral do Piauí",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "PI",
+      "codigos_cnj": [
+        "6.18"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 223,
+      "na_fonte": 92,
+      "por_categoria": {
+        "magistrado": 223
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trepi.json",
+        "indice": "indices/trepi.json"
+      }
+    },
+    {
+      "sigla": "TREPR",
+      "nome": "Tribunal Regional Eleitoral do Paraná",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "PR",
+      "codigos_cnj": [
+        "6.16"
+      ],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 813,
+      "na_fonte": 212,
+      "por_categoria": {
+        "magistrado": 813
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trepr.json",
+        "indice": "indices/trepr.json"
+      }
+    },
+    {
+      "sigla": "TRERJ",
+      "nome": "Tribunal Regional Eleitoral do Rio de Janeiro",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "RJ",
+      "codigos_cnj": [
+        "6.19"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 675,
+      "na_fonte": 189,
+      "por_categoria": {
+        "magistrado": 675
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trerj.json",
+        "indice": "indices/trerj.json"
+      }
+    },
+    {
+      "sigla": "TRERN",
+      "nome": "Tribunal Regional Eleitoral do Rio Grande do Norte",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "RN",
+      "codigos_cnj": [
+        "6.20"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 212,
+      "na_fonte": 73,
+      "por_categoria": {
+        "magistrado": 212
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trern.json",
+        "indice": "indices/trern.json"
+      }
+    },
+    {
+      "sigla": "TRERO",
+      "nome": "Tribunal Regional Eleitoral de Rondônia",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "RO",
+      "codigos_cnj": [
+        "6.22"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 296,
+      "na_fonte": 44,
+      "por_categoria": {
+        "magistrado": 296
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trero.json",
+        "indice": "indices/trero.json"
+      }
+    },
+    {
+      "sigla": "TRERR",
+      "nome": "Tribunal Regional Eleitoral de Roraima",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "RR",
+      "codigos_cnj": [
+        "6.23"
+      ],
+      "ultimo_mes_fonte": "2026-02",
+      "total": 80,
+      "na_fonte": 20,
+      "por_categoria": {
+        "magistrado": 80
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trerr.json",
+        "indice": "indices/trerr.json"
+      }
+    },
+    {
+      "sigla": "TRERS",
+      "nome": "Tribunal Regional Eleitoral do Rio Grande do Sul",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "RS",
+      "codigos_cnj": [
+        "6.21"
+      ],
+      "ultimo_mes_fonte": "2025-12",
+      "total": 668,
+      "na_fonte": 184,
+      "por_categoria": {
+        "magistrado": 668
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trers.json",
+        "indice": "indices/trers.json"
+      }
+    },
+    {
+      "sigla": "TRESC",
+      "nome": "Tribunal Regional Eleitoral de Santa Catarina",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "SC",
+      "codigos_cnj": [
+        "6.24"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 560,
+      "na_fonte": 133,
+      "por_categoria": {
+        "magistrado": 560
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tresc.json",
+        "indice": "indices/tresc.json"
+      }
+    },
+    {
+      "sigla": "TRESE",
+      "nome": "Tribunal Regional Eleitoral de Sergipe",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "SE",
+      "codigos_cnj": [
+        "6.25"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 196,
+      "na_fonte": 39,
+      "por_categoria": {
+        "magistrado": 196
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trese.json",
+        "indice": "indices/trese.json"
+      }
+    },
+    {
+      "sigla": "TRESP",
+      "nome": "Tribunal Regional Eleitoral de São Paulo",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "SP",
+      "codigos_cnj": [
+        "6.26"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 2082,
+      "na_fonte": 446,
+      "por_categoria": {
+        "magistrado": 2082
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tresp.json",
+        "indice": "indices/tresp.json"
+      }
+    },
+    {
+      "sigla": "TRETO",
+      "nome": "Tribunal Regional Eleitoral de Tocantins",
+      "tipo": "tribunal",
+      "segmento": "Eleitoral",
+      "uf": "TO",
+      "codigos_cnj": [
+        "6.27"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 144,
+      "na_fonte": 43,
+      "por_categoria": {
+        "magistrado": 144
+      },
+      "arquivos": {
+        "pessoas": "orgaos/treto.json",
+        "indice": "indices/treto.json"
+      }
+    },
+    {
+      "sigla": "TRF1",
+      "nome": "Tribunal Regional Federal da 1ª Região",
+      "tipo": "tribunal",
+      "segmento": "Federal",
+      "uf": null,
+      "codigos_cnj": [
+        "4.01"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 868,
+      "na_fonte": 497,
+      "por_categoria": {
+        "magistrado": 868
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trf1.json",
+        "indice": "indices/trf1.json"
+      }
+    },
+    {
+      "sigla": "TRF2",
+      "nome": "Tribunal Regional Federal da 2ª Região",
+      "tipo": "tribunal",
+      "segmento": "Federal",
+      "uf": null,
+      "codigos_cnj": [
+        "4.02"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 474,
+      "na_fonte": 369,
+      "por_categoria": {
+        "magistrado": 474
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trf2.json",
+        "indice": "indices/trf2.json"
+      }
+    },
+    {
+      "sigla": "TRF3",
+      "nome": "Tribunal Regional Federal da 3ª Região",
+      "tipo": "tribunal",
+      "segmento": "Federal",
+      "uf": null,
+      "codigos_cnj": [
+        "4.03"
+      ],
+      "ultimo_mes_fonte": "2025-06",
+      "total": 656,
+      "na_fonte": 567,
+      "por_categoria": {
+        "magistrado": 656
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trf3.json",
+        "indice": "indices/trf3.json"
+      }
+    },
+    {
+      "sigla": "TRF4",
+      "nome": "Tribunal Regional Federal da 4ª Região",
+      "tipo": "tribunal",
+      "segmento": "Federal",
+      "uf": null,
+      "codigos_cnj": [
+        "4.04"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 596,
+      "na_fonte": 508,
+      "por_categoria": {
+        "magistrado": 596
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trf4.json",
+        "indice": "indices/trf4.json"
+      }
+    },
+    {
+      "sigla": "TRF5",
+      "nome": "Tribunal Regional Federal da 5ª Região",
+      "tipo": "tribunal",
+      "segmento": "Federal",
+      "uf": null,
+      "codigos_cnj": [
+        "4.05"
+      ],
+      "ultimo_mes_fonte": "2026-07",
+      "total": 334,
+      "na_fonte": 271,
+      "por_categoria": {
+        "magistrado": 334
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trf5.json",
+        "indice": "indices/trf5.json"
+      }
+    },
+    {
+      "sigla": "TRF6",
+      "nome": "Tribunal Regional Federal da 6ª Região",
+      "tipo": "tribunal",
+      "segmento": "Federal",
+      "uf": null,
+      "codigos_cnj": [
+        "4.06"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 247,
+      "na_fonte": 195,
+      "por_categoria": {
+        "magistrado": 247
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trf6.json",
+        "indice": "indices/trf6.json"
+      }
+    },
+    {
+      "sigla": "TRT1",
+      "nome": "Tribunal Regional do Trabalho da 1ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.01"
+      ],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 570,
+      "na_fonte": 444,
+      "por_categoria": {
+        "magistrado": 570
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt1.json",
+        "indice": "indices/trt1.json"
+      }
+    },
+    {
+      "sigla": "TRT10",
+      "nome": "Tribunal Regional do Trabalho da 10ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.10"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 160,
+      "na_fonte": 135,
+      "por_categoria": {
+        "magistrado": 160
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt10.json",
+        "indice": "indices/trt10.json"
+      }
+    },
+    {
+      "sigla": "TRT11",
+      "nome": "Tribunal Regional do Trabalho da 11ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.11"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 139,
+      "na_fonte": 91,
+      "por_categoria": {
+        "magistrado": 139
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt11.json",
+        "indice": "indices/trt11.json"
+      }
+    },
+    {
+      "sigla": "TRT12",
+      "nome": "Tribunal Regional do Trabalho da 12ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.12"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 229,
+      "na_fonte": 183,
+      "por_categoria": {
+        "magistrado": 229
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt12.json",
+        "indice": "indices/trt12.json"
+      }
+    },
+    {
+      "sigla": "TRT13",
+      "nome": "Tribunal Regional do Trabalho da 13ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.13"
+      ],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 124,
+      "na_fonte": 88,
+      "por_categoria": {
+        "magistrado": 124
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt13.json",
+        "indice": "indices/trt13.json"
+      }
+    },
+    {
+      "sigla": "TRT14",
+      "nome": "Tribunal Regional do Trabalho da 14ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.14"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 155,
+      "na_fonte": 93,
+      "por_categoria": {
+        "magistrado": 155
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt14.json",
+        "indice": "indices/trt14.json"
+      }
+    },
+    {
+      "sigla": "TRT15",
+      "nome": "Tribunal Regional do Trabalho da 15ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.15"
+      ],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 733,
+      "na_fonte": 519,
+      "por_categoria": {
+        "magistrado": 733
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt15.json",
+        "indice": "indices/trt15.json"
+      }
+    },
+    {
+      "sigla": "TRT16",
+      "nome": "Tribunal Regional do Trabalho da 16ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.16"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 117,
+      "na_fonte": 62,
+      "por_categoria": {
+        "magistrado": 117
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt16.json",
+        "indice": "indices/trt16.json"
+      }
+    },
+    {
+      "sigla": "TRT17",
+      "nome": "Tribunal Regional do Trabalho da 17ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.17"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 93,
+      "na_fonte": 89,
+      "por_categoria": {
+        "magistrado": 93
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt17.json",
+        "indice": "indices/trt17.json"
+      }
+    },
+    {
+      "sigla": "TRT18",
+      "nome": "Tribunal Regional do Trabalho da 18ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.18"
+      ],
+      "ultimo_mes_fonte": "2025-11",
+      "total": 157,
+      "na_fonte": 132,
+      "por_categoria": {
+        "magistrado": 157
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt18.json",
+        "indice": "indices/trt18.json"
+      }
+    },
+    {
+      "sigla": "TRT19",
+      "nome": "Tribunal Regional do Trabalho da 19ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.19"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 126,
+      "na_fonte": 69,
+      "por_categoria": {
+        "magistrado": 126
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt19.json",
+        "indice": "indices/trt19.json"
+      }
+    },
+    {
+      "sigla": "TRT2",
+      "nome": "Tribunal Regional do Trabalho da 2ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.02"
+      ],
+      "ultimo_mes_fonte": "2026-08",
+      "total": 1211,
+      "na_fonte": 753,
+      "por_categoria": {
+        "magistrado": 1211
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt2.json",
+        "indice": "indices/trt2.json"
+      }
+    },
+    {
+      "sigla": "TRT20",
+      "nome": "Tribunal Regional do Trabalho da 20ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.20"
+      ],
+      "ultimo_mes_fonte": "2026-10",
+      "total": 68,
+      "na_fonte": 48,
+      "por_categoria": {
+        "magistrado": 68
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt20.json",
+        "indice": "indices/trt20.json"
+      }
+    },
+    {
+      "sigla": "TRT21",
+      "nome": "Tribunal Regional do Trabalho da 21ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.21"
+      ],
+      "ultimo_mes_fonte": "2026-01",
+      "total": 85,
+      "na_fonte": 63,
+      "por_categoria": {
+        "magistrado": 85
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt21.json",
+        "indice": "indices/trt21.json"
+      }
+    },
+    {
+      "sigla": "TRT22",
+      "nome": "Tribunal Regional do Trabalho da 22ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.22"
+      ],
+      "ultimo_mes_fonte": "2026-01",
+      "total": 53,
+      "na_fonte": 41,
+      "por_categoria": {
+        "magistrado": 53
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt22.json",
+        "indice": "indices/trt22.json"
+      }
+    },
+    {
+      "sigla": "TRT23",
+      "nome": "Tribunal Regional do Trabalho da 23ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.23"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 150,
+      "na_fonte": 101,
+      "por_categoria": {
+        "magistrado": 150
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt23.json",
+        "indice": "indices/trt23.json"
+      }
+    },
+    {
+      "sigla": "TRT24",
+      "nome": "Tribunal Regional do Trabalho da 24ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.24"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 96,
+      "na_fonte": 79,
+      "por_categoria": {
+        "magistrado": 96
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt24.json",
+        "indice": "indices/trt24.json"
+      }
+    },
+    {
+      "sigla": "TRT3",
+      "nome": "Tribunal Regional do Trabalho da 3ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.03"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 596,
+      "na_fonte": 452,
+      "por_categoria": {
+        "magistrado": 596
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt3.json",
+        "indice": "indices/trt3.json"
+      }
+    },
+    {
+      "sigla": "TRT4",
+      "nome": "Tribunal Regional do Trabalho da 4ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.04"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 591,
+      "na_fonte": 410,
+      "por_categoria": {
+        "magistrado": 591
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt4.json",
+        "indice": "indices/trt4.json"
+      }
+    },
+    {
+      "sigla": "TRT5",
+      "nome": "Tribunal Regional do Trabalho da 5ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.05"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 931,
+      "na_fonte": 285,
+      "por_categoria": {
+        "magistrado": 931
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt5.json",
+        "indice": "indices/trt5.json"
+      }
+    },
+    {
+      "sigla": "TRT6",
+      "nome": "Tribunal Regional do Trabalho da 6ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.06"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 310,
+      "na_fonte": 207,
+      "por_categoria": {
+        "magistrado": 310
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt6.json",
+        "indice": "indices/trt6.json"
+      }
+    },
+    {
+      "sigla": "TRT7",
+      "nome": "Tribunal Regional do Trabalho da 7ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.07"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 122,
+      "na_fonte": 104,
+      "por_categoria": {
+        "magistrado": 122
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt7.json",
+        "indice": "indices/trt7.json"
+      }
+    },
+    {
+      "sigla": "TRT8",
+      "nome": "Tribunal Regional do Trabalho da 8ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.08"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 252,
+      "na_fonte": 143,
+      "por_categoria": {
+        "magistrado": 252
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt8.json",
+        "indice": "indices/trt8.json"
+      }
+    },
+    {
+      "sigla": "TRT9",
+      "nome": "Tribunal Regional do Trabalho da 9ª Região",
+      "tipo": "tribunal",
+      "segmento": "Trabalho",
+      "uf": null,
+      "codigos_cnj": [
+        "5.09"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 393,
+      "na_fonte": 283,
+      "por_categoria": {
+        "magistrado": 393
+      },
+      "arquivos": {
+        "pessoas": "orgaos/trt9.json",
+        "indice": "indices/trt9.json"
+      }
+    },
+    {
+      "sigla": "TSE",
+      "nome": "Tribunal Superior Eleitoral",
+      "tipo": "tribunal",
+      "segmento": "Superior",
+      "uf": null,
+      "codigos_cnj": [
+        "6.00"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 118,
+      "na_fonte": 25,
+      "por_categoria": {
+        "magistrado": 118
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tse.json",
+        "indice": "indices/tse.json"
+      }
+    },
+    {
+      "sigla": "TST",
+      "nome": "Tribunal Superior do Trabalho",
+      "tipo": "tribunal",
+      "segmento": "Superior",
+      "uf": null,
+      "codigos_cnj": [
+        "5.00"
+      ],
+      "ultimo_mes_fonte": "2026-09",
+      "total": 128,
+      "na_fonte": 69,
+      "por_categoria": {
+        "magistrado": 128
+      },
+      "arquivos": {
+        "pessoas": "orgaos/tst.json",
+        "indice": "indices/tst.json"
+      }
+    }
+  ]
+}

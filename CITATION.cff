@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "togas: catálogo aberto de magistrados e membros do Ministério Público do Brasil"
+message: "Ao usar estes dados, cite o togas e a fonte original, DadosJusBr."
+type: dataset
+license: CC-BY-4.0
+version: 0.1.0
+date-released: 2026-12-11
+keywords:
+  - judiciário
+  - magistrados
+  - ministério público
+  - dados abertos
+repository-code: "https://github.com/whoisdon/togas"
+authors:
+  - name: "Contribuidores do Togas"
+references:
+  - type: dataset
+    title: "DadosJusBr"
+    url: "https://dadosjusbr.org"
+    license: CC-BY-4.0
+    authors:
+      - name: "Transparência Brasil"
