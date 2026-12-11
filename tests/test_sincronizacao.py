@@ -1,6 +1,6 @@
 import unittest
 
-from togas.sincronizacao import categoria, limpar_cargo, limpar_matricula, limpar_texto
+from togas.sincronizacao import categoria, corrigir_codificacao, limpar_cargo, limpar_matricula, limpar_texto
 
 
 class TestCategoria(unittest.TestCase):
@@ -49,3 +49,13 @@ class TestLimpeza(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestCorrigirCodificacao(unittest.TestCase):
+    def test_prefere_a_leitura_que_ja_existe_no_orgao(self):
+        quebrado = "LINDOMAR COQUEIRO JÃ\u0160NIOR"
+        self.assertEqual(corrigir_codificacao(quebrado, {"LINDOMAR COQUEIRO JUNIOR"}), "LINDOMAR COQUEIRO JÚNIOR")
+        self.assertEqual(corrigir_codificacao("RONALDO DESTÃ\u0160RRO", {"RONALDO DESTERRO"}), "RONALDO DESTÊRRO")
+
+    def test_nome_correto_passa_direto(self):
+        self.assertEqual(corrigir_codificacao("JOÃO DA SILVA", set()), "JOÃO DA SILVA")

@@ -1,1 +1,72 @@
 id_duplicado,id_canonico,fonte_url,justificativa
+MPF-01173,MPF-00212,https://dadosjusbr.org/orgao/mpf,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPF-01174,MPF-00393,https://dadosjusbr.org/orgao/mpf,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPGO-00445,MPGO-00194,https://dadosjusbr.org/orgao/mpgo,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPGO-00538,MPGO-00499,https://dadosjusbr.org/orgao/mpgo,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPMG-01267,MPMG-01173,https://dadosjusbr.org/orgao/mpmg,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPMG-01399,MPMG-01305,https://dadosjusbr.org/orgao/mpmg,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPMS-00220,MPMS-00061,https://dadosjusbr.org/orgao/mpms,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPMS-00222,MPMS-00208,https://dadosjusbr.org/orgao/mpms,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPMT-00266,MPMT-00089,https://dadosjusbr.org/orgao/mpmt,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPMT-00267,MPMT-00155,https://dadosjusbr.org/orgao/mpmt,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPMT-00307,MPMT-00314,https://dadosjusbr.org/orgao/mpmt,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+MPPB-00226,MPPB-00057,https://dadosjusbr.org/orgao/mppb,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPPB-00246,MPPB-00158,https://dadosjusbr.org/orgao/mppb,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPPR-00770,MPPR-00613,https://dadosjusbr.org/orgao/mppr,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPPR-00884,MPPR-00005,https://dadosjusbr.org/orgao/mppr,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPPR-00885,MPPR-00696,https://dadosjusbr.org/orgao/mppr,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPRR-00032,MPRR-00051,https://dadosjusbr.org/orgao/mprr,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+MPT-00702,MPT-00644,https://dadosjusbr.org/orgao/mpt,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPT-00743,MPT-00095,https://dadosjusbr.org/orgao/mpt,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+MPT-00745,MPT-00370,https://dadosjusbr.org/orgao/mpt,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJAL-00247,TJAL-00020,https://dadosjusbr.org/orgao/tjal,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJBA-00612,TJBA-00371,https://dadosjusbr.org/orgao/tjba,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJCE-00668,TJCE-00605,https://dadosjusbr.org/orgao/tjce,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJES-00465,TJES-00070,https://dadosjusbr.org/orgao/tjes,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJES-00466,TJES-00114,https://dadosjusbr.org/orgao/tjes,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJES-00489,TJES-00362,https://dadosjusbr.org/orgao/tjes,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJMA-00366,TJMA-00179,https://dadosjusbr.org/orgao/tjma,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJMG-01676,TJMG-01656,https://dadosjusbr.org/orgao/tjmg,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJMG-01765,TJMG-00596,https://dadosjusbr.org/orgao/tjmg,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJMT-00373,TJMT-00043,https://dadosjusbr.org/orgao/tjmt,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJPR-01410,TJPR-00248,https://dadosjusbr.org/orgao/tjpr,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJRJ-01366,TJRJ-00401,https://www.tjrj.jus.br/noticias/noticia/-/visualizar-conteudo/5111210/403728779,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJRJ-01398,TJRJ-01391,https://portaltj.tjrj.jus.br/web/portal-do-vitaliciamento/conselho-de-vitaliciamento/distribuicao-desembargadores-conselheiros,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJRJ-01442,TJRJ-00126,https://portaltj.tjrj.jus.br/web/portal-do-vitaliciamento/conselho-de-vitaliciamento/distribuicao-juizes-supervisores,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJRN-00262,TJRN-00253,https://dadosjusbr.org/orgao/tjrn,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJRS-01509,TJRS-00839,https://dadosjusbr.org/orgao/tjrs,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJSC-00893,TJSC-00747,https://dadosjusbr.org/orgao/tjsc,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TJSC-00894,TJSC-00291,https://dadosjusbr.org/orgao/tjsc,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TJSE-00217,TJSE-00165,https://dadosjusbr.org/orgao/tjse,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TJSP-03488,TJSP-02731,https://dadosjusbr.org/orgao/tjsp,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREAC-00099,TREAC-00048,https://dadosjusbr.org/orgao/treac,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREAL-00142,TREAL-00069,https://dadosjusbr.org/orgao/treal,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREAL-00200,TREAL-00070,https://dadosjusbr.org/orgao/treal,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREDF-00109,TREDF-00104,https://dadosjusbr.org/orgao/tredf,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREES-00087,TREES-00138,https://dadosjusbr.org/orgao/trees,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TREES-00266,TREES-00018,https://dadosjusbr.org/orgao/trees,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREMA-00280,TREMA-00024,https://dadosjusbr.org/orgao/trema,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREMG-00929,TREMG-00145,https://dadosjusbr.org/orgao/tremg,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TREPB-00196,TREPB-00110,https://dadosjusbr.org/orgao/trepb,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TRERJ-00506,TRERJ-00020,https://dadosjusbr.org/orgao/trerj,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TRESP-01909,TRESP-01689,https://dadosjusbr.org/orgao/tresp,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00685,TRF1-00482,https://www.trf1.jus.br/sjgo/7-vara-federal/7-vara-federal,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00693,TRF1-00525,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00701,TRF1-00380,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00702,TRF1-00564,https://www.trf1.jus.br/sjpa/institucional/juizes-federais,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00711,TRF1-00240,https://www.trf1.jus.br/sjma/varas-federais/1-vara-de-imperatriz-ma,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00738,TRF1-00447,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00770,TRF1-00344,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00771,TRF1-00610,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00775,TRF1-00182,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00776,TRF1-00446,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00854,TRF1-00623,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00855,TRF1-00401,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00856,TRF1-00275,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00857,TRF1-00488,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00858,TRF1-00605,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF1-00867,TRF1-00862,https://dadosjusbr.org/orgao/trf1,nome com codificação quebrada na fonte; os dois registros nunca aparecem no mesmo mês
+TRF2-00466,TRF2-00147,https://dadosjusbr.org/orgao/trf2,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TRT12-00208,TRT12-00133,https://dadosjusbr.org/orgao/trt12,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TRT12-00209,TRT12-00148,https://dadosjusbr.org/orgao/trt12,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês
+TRT8-00164,TRT8-00157,https://dadosjusbr.org/orgao/trt8,mesmo nome com e sem hífen ou apóstrofo na fonte; os dois registros nunca aparecem no mesmo mês

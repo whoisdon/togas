@@ -1,6 +1,13 @@
 import unittest
 
-from togas.registro import mes_seguinte, nome_identifica, normalizar_nome, ordem_id
+from togas.registro import (
+    chave_compacta,
+    mes_seguinte,
+    nome_identifica,
+    normalizar_nome,
+    ordem_id,
+    reparar_codificacao,
+)
 
 
 class TestNormalizacao(unittest.TestCase):
@@ -23,3 +30,27 @@ class TestNormalizacao(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestCodificacao(unittest.TestCase):
+    def test_nome_correto_nao_e_alterado(self):
+        self.assertEqual(reparar_codificacao("JOÃO MAGALHÃES"), [])
+
+    def test_texto_utf8_lido_como_cp1252_em_maiusculas(self):
+        self.assertIn("MAGALHÃES", reparar_codificacao("MAGALHÃ\u0191ES"))
+        self.assertIn("JOSÉ", reparar_codificacao("JOSÃ\u2030"))
+        self.assertIn("GONÇALVES", reparar_codificacao("GONÃ\u2021ALVES"))
+
+    def test_byte_sem_caractere_no_cp1252(self):
+        self.assertIn("CÁSSIA", reparar_codificacao("CÃ\x81SSIA"))
+
+    def test_leitura_ambigua_traz_as_duas_opcoes(self):
+        leituras = reparar_codificacao("JÃ\u0160NIOR")
+        self.assertIn("JÚNIOR", leituras)
+        self.assertIn("JÊNIOR", leituras)
+
+
+class TestChaveCompacta(unittest.TestCase):
+    def test_hifen_e_apostrofo(self):
+        self.assertEqual(chave_compacta(normalizar_nome("Abi-Ramia")), chave_compacta(normalizar_nome("ABIRAMIA")))
+        self.assertEqual(chave_compacta(normalizar_nome("D'Amico")), chave_compacta(normalizar_nome("D AMICO")))

@@ -95,6 +95,57 @@ class Caminhos:
         return self.raiz / ".cache"
 
 
+# Texto UTF-8 lido como cp1252 ou latin-1 e depois convertido para maiúsculas:
+# "MAGALHÃES" chega como "MAGALHÃƑES" e "CÁSSIA" como "CÃ\x81SSIA".
+_MOJIBAKE = re.compile(
+    "[\u00c2\u00c3][\u0080-\u00bf\u0152\u0153\u0160\u0161\u0178\u017d\u017e\u0191\u0192"
+    "\u02c6\u02dc\u2013-\u203a\u20ac\u2122]"
+)
+
+
+def _bytes_possiveis(c: str) -> list[int]:
+    """Bytes que podem ter originado o caractere, considerando a perda da caixa."""
+    saida: list[int] = []
+    for variante in dict.fromkeys((c, c.lower())):
+        for codificacao in ("cp1252", "latin-1"):
+            try:
+                b = variante.encode(codificacao)[0]
+            except UnicodeEncodeError:
+                continue
+            if 0x80 <= b <= 0xBF and b not in saida:
+                saida.append(b)
+    return saida
+
+
+def reparar_codificacao(nome: str) -> list[str]:
+    """Leituras possíveis de um nome com codificação quebrada, da mais provável para a menos.
+
+    Devolve lista vazia quando o nome não tem sinais de codificação quebrada.
+    """
+    if not _MOJIBAKE.search(nome or ""):
+        return []
+    leituras = [""]
+    pos = 0
+    for m in _MOJIBAKE.finditer(nome):
+        trecho = nome[pos:m.start()]
+        lider = 0xC3 if m.group()[0] == "\u00c3" else 0xC2
+        opcoes = []
+        for b in _bytes_possiveis(m.group()[1]):
+            try:
+                opcoes.append(bytes([lider, b]).decode("utf-8").upper())
+            except UnicodeDecodeError:
+                pass
+        opcoes = opcoes or [m.group()]
+        leituras = [l + trecho + o for l in leituras for o in opcoes][:16]
+        pos = m.end()
+    return [l + nome[pos:] for l in leituras]
+
+
+def chave_compacta(chave: str) -> str:
+    """Nome normalizado sem espaços: iguala "ABI RAMIA", "ABI-RAMIA" e "ABIRAMIA"."""
+    return chave.replace(" ", "")
+
+
 def normalizar_nome(nome: str) -> str:
     """Chave de comparação de nomes.
 

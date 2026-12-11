@@ -152,10 +152,10 @@
       "uf": null,
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2026-10",
-      "total": 1340,
+      "total": 1338,
       "na_fonte": 1119,
       "por_categoria": {
-        "membro_mp": 1340
+        "membro_mp": 1338
       },
       "arquivos": {
         "pessoas": "orgaos/mpf.json",
@@ -170,10 +170,10 @@
       "uf": "GO",
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2025-11",
-      "total": 542,
+      "total": 540,
       "na_fonte": 449,
       "por_categoria": {
-        "membro_mp": 542
+        "membro_mp": 540
       },
       "arquivos": {
         "pessoas": "orgaos/mpgo.json",
@@ -224,10 +224,10 @@
       "uf": "MG",
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2025-12",
-      "total": 1399,
+      "total": 1397,
       "na_fonte": 1157,
       "por_categoria": {
-        "membro_mp": 1399
+        "membro_mp": 1397
       },
       "arquivos": {
         "pessoas": "orgaos/mpmg.json",
@@ -242,10 +242,10 @@
       "uf": "MS",
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2023-10",
-      "total": 247,
+      "total": 245,
       "na_fonte": 218,
       "por_categoria": {
-        "membro_mp": 247
+        "membro_mp": 245
       },
       "arquivos": {
         "pessoas": "orgaos/mpms.json",
@@ -260,10 +260,10 @@
       "uf": "MT",
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2025-12",
-      "total": 318,
+      "total": 315,
       "na_fonte": 0,
       "por_categoria": {
-        "membro_mp": 318
+        "membro_mp": 315
       },
       "arquivos": {
         "pessoas": "orgaos/mpmt.json",
@@ -296,10 +296,10 @@
       "uf": "PB",
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2026-04",
-      "total": 322,
+      "total": 320,
       "na_fonte": 211,
       "por_categoria": {
-        "membro_mp": 322
+        "membro_mp": 320
       },
       "arquivos": {
         "pessoas": "orgaos/mppb.json",
@@ -350,10 +350,10 @@
       "uf": "PR",
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2025-11",
-      "total": 986,
+      "total": 983,
       "na_fonte": 809,
       "por_categoria": {
-        "membro_mp": 986
+        "membro_mp": 983
       },
       "arquivos": {
         "pessoas": "orgaos/mppr.json",
@@ -422,10 +422,10 @@
       "uf": "RR",
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2024-11",
-      "total": 51,
+      "total": 50,
       "na_fonte": 50,
       "por_categoria": {
-        "membro_mp": 51
+        "membro_mp": 50
       },
       "arquivos": {
         "pessoas": "orgaos/mprr.json",
@@ -508,10 +508,10 @@
       "uf": null,
       "codigos_cnj": [],
       "ultimo_mes_fonte": "2025-09",
-      "total": 834,
+      "total": 831,
       "na_fonte": 776,
       "por_categoria": {
-        "membro_mp": 834
+        "membro_mp": 831
       },
       "arquivos": {
         "pessoas": "orgaos/mpt.json",
@@ -638,10 +638,10 @@
         "8.02"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 315,
+      "total": 314,
       "na_fonte": 249,
       "por_categoria": {
-        "magistrado": 315
+        "magistrado": 314
       },
       "arquivos": {
         "pessoas": "orgaos/tjal.json",
@@ -698,10 +698,10 @@
         "8.05"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 840,
+      "total": 839,
       "na_fonte": 673,
       "por_categoria": {
-        "magistrado": 840
+        "magistrado": 839
       },
       "arquivos": {
         "pessoas": "orgaos/tjba.json",
@@ -718,10 +718,10 @@
         "8.06"
       ],
       "ultimo_mes_fonte": "2026-07",
-      "total": 741,
+      "total": 740,
       "na_fonte": 598,
       "por_categoria": {
-        "magistrado": 741
+        "magistrado": 740
       },
       "arquivos": {
         "pessoas": "orgaos/tjce.json",
@@ -758,10 +758,10 @@
         "8.08"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 561,
+      "total": 558,
       "na_fonte": 412,
       "por_categoria": {
-        "magistrado": 561
+        "magistrado": 558
       },
       "arquivos": {
         "pessoas": "orgaos/tjes.json",
@@ -798,10 +798,10 @@
         "8.10"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 529,
+      "total": 528,
       "na_fonte": 464,
       "por_categoria": {
-        "magistrado": 529
+        "magistrado": 528
       },
       "arquivos": {
         "pessoas": "orgaos/tjma.json",
@@ -818,10 +818,10 @@
         "8.13"
       ],
       "ultimo_mes_fonte": "2026-02",
-      "total": 1822,
+      "total": 1820,
       "na_fonte": 1598,
       "por_categoria": {
-        "magistrado": 1822
+        "magistrado": 1820
       },
       "arquivos": {
         "pessoas": "orgaos/tjmg.json",
@@ -918,10 +918,10 @@
         "8.11"
       ],
       "ultimo_mes_fonte": "2026-07",
-      "total": 539,
+      "total": 538,
       "na_fonte": 426,
       "por_categoria": {
-        "magistrado": 539
+        "magistrado": 538
       },
       "arquivos": {
         "pessoas": "orgaos/tjmt.json",
@@ -1018,10 +1018,10 @@
         "8.16"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 1542,
+      "total": 1541,
       "na_fonte": 1202,
       "por_categoria": {
-        "magistrado": 1542
+        "magistrado": 1541
       },
       "arquivos": {
         "pessoas": "orgaos/tjpr.json",
@@ -1038,10 +1038,10 @@
         "8.19"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 1446,
+      "total": 1443,
       "na_fonte": 1240,
       "por_categoria": {
-        "magistrado": 1446
+        "magistrado": 1443
       },
       "arquivos": {
         "pessoas": "orgaos/tjrj.json",
@@ -1058,10 +1058,10 @@
         "8.20"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 300,
+      "total": 299,
       "na_fonte": 236,
       "por_categoria": {
-        "magistrado": 300
+        "magistrado": 299
       },
       "arquivos": {
         "pessoas": "orgaos/tjrn.json",
@@ -1118,10 +1118,10 @@
         "8.21"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 1557,
+      "total": 1556,
       "na_fonte": 1287,
       "por_categoria": {
-        "magistrado": 1557
+        "magistrado": 1556
       },
       "arquivos": {
         "pessoas": "orgaos/tjrs.json",
@@ -1138,10 +1138,10 @@
         "8.24"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 894,
+      "total": 892,
       "na_fonte": 782,
       "por_categoria": {
-        "magistrado": 894
+        "magistrado": 892
       },
       "arquivos": {
         "pessoas": "orgaos/tjsc.json",
@@ -1158,10 +1158,10 @@
         "8.25"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 246,
+      "total": 245,
       "na_fonte": 218,
       "por_categoria": {
-        "magistrado": 246
+        "magistrado": 245
       },
       "arquivos": {
         "pessoas": "orgaos/tjse.json",
@@ -1178,10 +1178,10 @@
         "8.26"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 4041,
+      "total": 4040,
       "na_fonte": 3553,
       "por_categoria": {
-        "magistrado": 4041
+        "magistrado": 4040
       },
       "arquivos": {
         "pessoas": "orgaos/tjsp.json",
@@ -1218,10 +1218,10 @@
         "6.01"
       ],
       "ultimo_mes_fonte": "2026-06",
-      "total": 121,
+      "total": 120,
       "na_fonte": 24,
       "por_categoria": {
-        "magistrado": 121
+        "magistrado": 120
       },
       "arquivos": {
         "pessoas": "orgaos/treac.json",
@@ -1238,10 +1238,10 @@
         "6.02"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 254,
+      "total": 252,
       "na_fonte": 59,
       "por_categoria": {
-        "magistrado": 254
+        "magistrado": 252
       },
       "arquivos": {
         "pessoas": "orgaos/treal.json",
@@ -1338,10 +1338,10 @@
         "6.07"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 206,
+      "total": 205,
       "na_fonte": 78,
       "por_categoria": {
-        "magistrado": 206
+        "magistrado": 205
       },
       "arquivos": {
         "pessoas": "orgaos/tredf.json",
@@ -1358,10 +1358,10 @@
         "6.08"
       ],
       "ultimo_mes_fonte": "2025-12",
-      "total": 269,
+      "total": 267,
       "na_fonte": 69,
       "por_categoria": {
-        "magistrado": 269
+        "magistrado": 267
       },
       "arquivos": {
         "pessoas": "orgaos/trees.json",
@@ -1398,10 +1398,10 @@
         "6.10"
       ],
       "ultimo_mes_fonte": "2026-08",
-      "total": 417,
+      "total": 416,
       "na_fonte": 125,
       "por_categoria": {
-        "magistrado": 417
+        "magistrado": 416
       },
       "arquivos": {
         "pessoas": "orgaos/trema.json",
@@ -1418,10 +1418,10 @@
         "6.13"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 1091,
+      "total": 1090,
       "na_fonte": 335,
       "por_categoria": {
-        "magistrado": 1091
+        "magistrado": 1090
       },
       "arquivos": {
         "pessoas": "orgaos/tremg.json",
@@ -1498,10 +1498,10 @@
         "6.15"
       ],
       "ultimo_mes_fonte": "2026-08",
-      "total": 303,
+      "total": 302,
       "na_fonte": 91,
       "por_categoria": {
-        "magistrado": 303
+        "magistrado": 302
       },
       "arquivos": {
         "pessoas": "orgaos/trepb.json",
@@ -1578,10 +1578,10 @@
         "6.19"
       ],
       "ultimo_mes_fonte": "2026-08",
-      "total": 675,
+      "total": 674,
       "na_fonte": 189,
       "por_categoria": {
-        "magistrado": 675
+        "magistrado": 674
       },
       "arquivos": {
         "pessoas": "orgaos/trerj.json",
@@ -1718,10 +1718,10 @@
         "6.26"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 2082,
+      "total": 2081,
       "na_fonte": 446,
       "por_categoria": {
-        "magistrado": 2082
+        "magistrado": 2081
       },
       "arquivos": {
         "pessoas": "orgaos/tresp.json",
@@ -1758,10 +1758,10 @@
         "4.01"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 868,
+      "total": 852,
       "na_fonte": 497,
       "por_categoria": {
-        "magistrado": 868
+        "magistrado": 852
       },
       "arquivos": {
         "pessoas": "orgaos/trf1.json",
@@ -1778,10 +1778,10 @@
         "4.02"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 474,
+      "total": 473,
       "na_fonte": 369,
       "por_categoria": {
-        "magistrado": 474
+        "magistrado": 473
       },
       "arquivos": {
         "pessoas": "orgaos/trf2.json",
@@ -1938,10 +1938,10 @@
         "5.12"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 229,
+      "total": 227,
       "na_fonte": 183,
       "por_categoria": {
-        "magistrado": 229
+        "magistrado": 227
       },
       "arquivos": {
         "pessoas": "orgaos/trt12.json",
@@ -2318,10 +2318,10 @@
         "5.08"
       ],
       "ultimo_mes_fonte": "2026-09",
-      "total": 252,
+      "total": 251,
       "na_fonte": 143,
       "por_categoria": {
-        "magistrado": 252
+        "magistrado": 251
       },
       "arquivos": {
         "pessoas": "orgaos/trt8.json",

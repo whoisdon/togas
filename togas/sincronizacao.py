@@ -28,12 +28,14 @@ from .registro import (
     COLUNAS_ORGAOS,
     COLUNAS_PESSOAS,
     Caminhos,
+    chave_compacta,
     gravar_csv,
     ler_csv,
     nome_identifica,
     normalizar_nome,
     novo_id,
     ordem_id,
+    reparar_codificacao,
 )
 
 _PENSIONISTA = re.compile(r"\bPENS(IONISTA|IONISTAS|AO)\b|\bINSTITUIDOR")
@@ -108,12 +110,28 @@ def _metadados_orgao(o: dict, atual: dict) -> dict:
     }
 
 
-def _observar(caminhos: Caminhos, orgao: str, tipo: str, meses: list[str]) -> tuple[dict, str | None, set]:
+def corrigir_codificacao(nome: str, conhecidos: set[str]) -> str:
+    """Repara nomes com codificação quebrada na fonte.
+
+    Quando há mais de uma leitura possível, prefere a que já existe no órgão.
+    """
+    leituras = reparar_codificacao(nome)
+    if not leituras:
+        return nome
+    for leitura in leituras:
+        if normalizar_nome(leitura) in conhecidos:
+            return leitura
+    return leituras[0]
+
+
+def _observar(caminhos: Caminhos, orgao: str, tipo: str, meses: list[str],
+              conhecidos: set[str] | None = None) -> tuple[dict, str | None, set]:
     """Lê do cache os meses de um órgão.
 
     Retorna as observações por nome normalizado, o último mês com dados e os nomes
     que apareceram repetidos dentro de um mesmo mês.
     """
+    conhecidos = conhecidos or set()
     observacoes: dict[str, dict] = {}
     repetidos: set[str] = set()
     ultimo: str | None = None
@@ -124,7 +142,7 @@ def _observar(caminhos: Caminhos, orgao: str, tipo: str, meses: list[str]) -> tu
         ultimo = max(ultimo or mes, mes)
         no_mes: defaultdict[str, int] = defaultdict(int)
         for linha in linhas:
-            nome = (linha.get("nome") or "").strip()
+            nome = corrigir_codificacao(limpar_texto(linha.get("nome")), conhecidos)
             chave = normalizar_nome(nome)
             cargo = (linha.get("funcao") or "").strip()
             cat = categoria(cargo, tipo)
@@ -155,6 +173,25 @@ def sincronizar(caminhos: Caminhos, desde: str, filtro: set[str] | None = None, 
         if alvo:
             por_chave.setdefault((alvo["orgao"], normalizar_nome(apelido["apelido"])), alvo)
 
+    # Registros mesclados: novas observações atualizam o identificador vigente.
+    canonico = {m["id_duplicado"]: m["id_canonico"] for m in ler_csv(caminhos.mesclagens)}
+
+    def vigente(r: dict) -> dict:
+        vistos = set()
+        while r["id"] in canonico and r["id"] not in vistos and canonico[r["id"]] in por_id:
+            vistos.add(r["id"])
+            r = por_id[canonico[r["id"]]]
+        return r
+
+    # Hífen e apóstrofo variam entre meses na fonte ("D'AMICO", "D AMICO", "DAMICO").
+    por_compacta: dict[tuple[str, str], dict] = {}
+    for (sigla_r, chave_r), r in sorted(por_chave.items(), key=lambda t: ordem_id(t[1]["id"])):
+        por_compacta.setdefault((sigla_r, chave_compacta(chave_r)), vigente(r))
+
+    def localizar(sigla: str, chave: str) -> dict | None:
+        r = por_chave.get((sigla, chave)) or por_compacta.get((sigla, chave_compacta(chave)))
+        return vigente(r) if r else None
+
     sequencia: defaultdict[str, int] = defaultdict(int)
     for r in registro:
         sigla, seq = ordem_id(r["id"])
@@ -172,7 +209,8 @@ def sincronizar(caminhos: Caminhos, desde: str, filtro: set[str] | None = None, 
     revisao: list[dict] = []
     for o in orgaos:
         orgao, sigla = o["id_orgao"], o["id_orgao"].upper()
-        observacoes, ultimo, repetidos = _observar(caminhos, orgao, o["tipo"], meses_cache.get(orgao, []))
+        conhecidos = {c for (s_, c) in por_chave if s_ == sigla}
+        observacoes, ultimo, repetidos = _observar(caminhos, orgao, o["tipo"], meses_cache.get(orgao, []), conhecidos)
         if ultimo:
             atual = orgaos_csv[sigla]["ultimo_mes_fonte"]
             orgaos_csv[sigla]["ultimo_mes_fonte"] = max(atual or ultimo, ultimo)
@@ -180,7 +218,7 @@ def sincronizar(caminhos: Caminhos, desde: str, filtro: set[str] | None = None, 
         novos = []
         for chave, obs in observacoes.items():
             primeiro, ultimo_obs = min(obs["meses"]), max(obs["meses"])
-            existente = por_chave.get((sigla, chave))
+            existente = localizar(sigla, chave)
             if not existente:
                 novos.append((primeiro, chave, obs, ultimo_obs))
                 continue
@@ -212,11 +250,13 @@ def sincronizar(caminhos: Caminhos, desde: str, filtro: set[str] | None = None, 
                 "homonimo_suspeito": "1" if chave in repetidos else "",
             }
             registro.append(linha)
+            por_id[linha["id"]] = linha
             por_chave[(sigla, chave)] = linha
+            por_compacta.setdefault((sigla, chave_compacta(chave)), linha)
         novos_total += len(novos)
 
         for chave in sorted(repetidos):
-            alvo = por_chave.get((sigla, chave))
+            alvo = localizar(sigla, chave)
             if alvo:
                 revisao.append({"id": alvo["id"], "orgao": sigla, "nome_normalizado": chave,
                                 "motivo": "mesmo nome mais de uma vez no mesmo mes"})

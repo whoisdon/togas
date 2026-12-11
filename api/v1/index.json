@@ -8,14 +8,14 @@
       "ministerio_publico": 30,
       "tribunal": 92
     },
-    "pessoas": 58436,
+    "pessoas": 58365,
     "por_categoria": {
-      "magistrado": 43983,
-      "membro_mp": 14453
+      "magistrado": 43932,
+      "membro_mp": 14433
     },
     "na_fonte": 39957,
-    "fora_da_fonte": 18479,
-    "mesclados": 0
+    "fora_da_fonte": 18408,
+    "mesclados": 71
   },
   "licenca": {
     "dados": "CC-BY-4.0",
